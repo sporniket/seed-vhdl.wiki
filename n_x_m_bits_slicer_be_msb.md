@@ -1,6 +1,6 @@
 # Synopsis
 
-Serialize a _N×M_ bits value into a sequence of _N_ values of _M_bits, starting from the Most Significant Slice (MSS). When _M = 1_, this is a serializer.
+Serialize a _N×M_ bits value into a sequence of _N_ values of _M_ bits, starting from the Most Significant Slice (MSS). When _M = 1_, this is a serializer.
 
 ## Parameters
 
