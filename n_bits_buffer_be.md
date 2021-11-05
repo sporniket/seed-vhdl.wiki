@@ -17,7 +17,7 @@ A data buffer.
 |rst|in|hi|asynchronous reset : value is reset to «zero»|
 |clk|in|hi|clock : on leading edge, the state is updated|
 |cs|in|hi|chip select : when asserted at leading clock edge, input data is loaded|
-|oe|in|hi|output enable : when asserted at leading clock edge, the output bit is updated|
+|oe|in|hi|output enable : when asserted at leading clock edge, the output is updated|
 
 ## Input signals
 
