@@ -12,7 +12,7 @@ Welcome to the seed-vhdl wiki!
 
 ## TODO
 
+* [[k_x_n_bits_register_set_be]]
 * [[n_x_m_bits_slicer_be_msb]]
 * [[n_x_m_bits_joiner_be_msb]]
 * [[n_bits_deserializer_be_msb]]
-* [[k_x_n_bits_register_set_be]]
