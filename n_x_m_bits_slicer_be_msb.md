@@ -1,0 +1,40 @@
+# Synopsis
+
+Serialize a _N×M_ bits value into a sequence of _N_ values of _M_bits, starting from the Most Significant Slice (MSS). When _M = 1_, this is a serializer.
+
+## Parameters
+
+|Name|Type|Default|Description|
+|---|---|---|---|
+|slice_count|integer|32|The number of slices|
+|slice_width|integer|1|The width of each slice|
+
+# Ports
+
+## Control signals
+
+|Name|Direction|Type|Description|
+|---|---|---|---|
+|rst|in|hi|asynchronous reset : value is reset to «zero»|
+|clk|in|hi|clock : on leading edge, the state is updated|
+|cs|in|hi|chip select : when asserted at leading clock edge, input data is used|
+|oe|in|hi|output enable : when asserted at leading clock edge, the output is updated|
+
+## Input signals
+
+_Input are used only when `cs` is asserted._
+
+|Name|Direction|Type|Description|
+|---|---|---|---|
+|ds|in|hi|data strobe : when asserted at leading clock edge, the register loads its value from `x` ; when `oe` is asserted, the MSB is available at `q`|
+|x|in|vc(slice_count * slice_width - 1 downto 0)|data to slice|
+
+## Input signals
+
+_Output are updated only when `oe` or `rst` are asserted._
+
+|Name|Direction|Type|Description|
+|---|---|---|---|
+|q|out|vc(slice_width - 1 downto 0)|the next slice, starting from the MSS|
+|q_bar|out|vc(slice_width - 1 downto 0)|the negated value of `q`|
+|q_ack|out|hi|'ACKnowledge', asserted when `q` is the LSS (Least Significant Slice)|
