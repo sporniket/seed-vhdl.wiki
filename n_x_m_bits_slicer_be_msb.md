@@ -22,7 +22,7 @@ Serialize a _N×M_ bits value into a sequence of _N_ values of _M_ bits, startin
 
 ## Input signals
 
-_Input are used only when `cs` is asserted._
+_Inputs are used only when `cs` is asserted._
 
 |Name|Direction|Type|Description|
 |---|---|---|---|
@@ -31,7 +31,7 @@ _Input are used only when `cs` is asserted._
 
 ## Output signals
 
-_Output are updated only when `oe` or `rst` are asserted._
+_Outputs are updated only when `oe` or `rst` are asserted._
 
 |Name|Direction|Type|Description|
 |---|---|---|---|
