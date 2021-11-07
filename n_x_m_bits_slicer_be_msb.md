@@ -26,8 +26,8 @@ _Input are used only when `cs` is asserted._
 
 |Name|Direction|Type|Description|
 |---|---|---|---|
-|ds|in|hi|data strobe : when asserted at leading clock edge, the register loads its value from `x` ; when `oe` is asserted, the MSB is available at `q`|
 |x|in|vc(slice_count * slice_width - 1 downto 0)|data to slice|
+|x_strobe|in|hi|data strobe : when asserted at leading clock edge, the register loads its value from `x` ; when `oe` is asserted, the MSB is available at `q`|
 
 ## Output signals
 
