@@ -23,8 +23,12 @@ A counter with a given width.
 
 _None_
 
-## Input signals
+## Output signals
 
 |Name|Direction|Type|Description|
 |---|---|---|---|
 |q|out|vc(width - 1 downto 0)|the value of the counter|
+
+## Test bench
+
+_When `rst` is asserted, the expected value is tested without clock pulse_
