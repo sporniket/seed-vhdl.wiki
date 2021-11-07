@@ -37,7 +37,7 @@ _Outputs are updated only when `oe` or `rst` are asserted._
 |---|---|---|---|
 |q|out|vc(slice_width - 1 downto 0)|the next slice, starting from the MSS|
 |q_bar|out|vc(slice_width - 1 downto 0)|the negated value of `q`|
-|q_ack|out|hi|'ACKnowledge', asserted when `q` is the LSS (Least Significant Slice)|
+|q_strobe|out|hi|output strobe, asserted when `q` is the LSS (Least Significant Slice)|
 
 # Test bench
 
