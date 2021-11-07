@@ -28,7 +28,7 @@ _Input are used only when `cs` is asserted._
 |---|---|---|---|
 |x|in|vc(slice_width - 1 downto 0)|a slice of the full data|
 
-## Input signals
+## Output signals
 
 _Output are updated only when `oe` or `rst` are asserted._
 
@@ -37,3 +37,7 @@ _Output are updated only when `oe` or `rst` are asserted._
 |q|out|vc(slice_count * slice_width - 1 downto 0)|the value being deserialized|
 |q_bar|out|vc(slice_count * slice_width - 1 downto 0)|the negated value of `q`|
 |q_ack|out|hi|'ACKnowledge', asserted the LSS (Least Significant Slice) has been joined, meaning that `q` holds the final result|
+
+## Test bench
+
+_When `rst` is asserted, the expected value is tested without clock pulse_
