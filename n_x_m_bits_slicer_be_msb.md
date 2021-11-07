@@ -29,7 +29,7 @@ _Input are used only when `cs` is asserted._
 |ds|in|hi|data strobe : when asserted at leading clock edge, the register loads its value from `x` ; when `oe` is asserted, the MSB is available at `q`|
 |x|in|vc(slice_count * slice_width - 1 downto 0)|data to slice|
 
-## Input signals
+## Output signals
 
 _Output are updated only when `oe` or `rst` are asserted._
 
@@ -38,3 +38,20 @@ _Output are updated only when `oe` or `rst` are asserted._
 |q|out|vc(slice_width - 1 downto 0)|the next slice, starting from the MSS|
 |q_bar|out|vc(slice_width - 1 downto 0)|the negated value of `q`|
 |q_ack|out|hi|'ACKnowledge', asserted when `q` is the LSS (Least Significant Slice)|
+
+# Test bench
+
+_When `rst` is asserted, the expected value is tested without clock pulse_
+
+| rst | oe | cs | ds | q | q_bar | q_watch |
+|---|---|---|---|---|---|---|
+| hi_asserted | hi_negated | hi_negated | hi_negated | '0' | '1' | '0' |
+| hi_negated | hi_asserted | hi_negated | hi_asserted | '0' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_asserted | '1' | '0' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '1' | '0' | '0' |
+| hi_negated | hi_negated | hi_asserted | hi_negated | '1' | '0' | '0' |
+| hi_negated | hi_asserted | hi_negated | hi_negated | '0' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '1' | '0' | '1' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '0' |
