@@ -36,8 +36,27 @@ _Output are updated only when `oe` or `rst` are asserted._
 |---|---|---|---|
 |q|out|vc(slice_count * slice_width - 1 downto 0)|the value being deserialized|
 |q_bar|out|vc(slice_count * slice_width - 1 downto 0)|the negated value of `q`|
-|q_ack|out|hi|'ACKnowledge', asserted the LSS (Least Significant Slice) has been joined, meaning that `q` holds the final result|
+|q_strobe|out|hi|output strobe, asserted when the LSS (Least Significant Slice) has been joined, meaning that `q` holds the final result|
 
 ## Test bench
 
 _When `rst` is asserted, the expected value is tested without clock pulse_
+
+## Constant values
+
+* `slice_count := 5`
+* `slice_width := 2`
+
+## Test descriptors
+
+| rst | oe | cs | x | q | q_bar | q_strobe |
+|---|---|---|---|---|---|---|
+| hi_asserted | hi_negated | hi_negated | "11" | "0000000000" | "1111111111" | '0' |
+| hi_negated | hi_asserted | hi_negated | "11" | "0000000000" | "1111111111" | '0' |
+| hi_negated | hi_asserted | hi_asserted | "10" | "0000000010" | "1111111101" | '0' |
+| hi_negated | hi_asserted | hi_asserted | "01" | "0000001001" | "1111110110" | '0' |
+| hi_negated | hi_asserted | hi_asserted | "10" | "0000100110" | "1111011001" | '0' |
+| hi_negated | hi_negated | hi_asserted | "10" | "0000100110" | "1111011001" | '0' |
+| hi_negated | hi_asserted | hi_negated | "01" | "0010011010" | "1101100101" | '0' |
+| hi_negated | hi_asserted | hi_asserted | "10" | "1001101010" | "0110010101" | '1' |
+| hi_negated | hi_asserted | hi_asserted | "00" | "0110101000" | "1001010111" | '0' |
