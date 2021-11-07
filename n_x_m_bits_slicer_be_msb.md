@@ -50,7 +50,7 @@ _When `rst` is asserted, the expected value is tested without clock pulse_
 * `x := "1001100110"`
 
 
-| rst | oe | cs | x_strobe | q | q_bar | q_watch |
+| rst | oe | cs | x_strobe | q | q_bar | q_strobe |
 |---|---|---|---|---|---|---|
 | hi_asserted | hi_negated | hi_negated | hi_negated | "00" | "11" | '0' |
 | hi_negated | hi_asserted | hi_negated | hi_asserted | "00" | "11" | '0' |
