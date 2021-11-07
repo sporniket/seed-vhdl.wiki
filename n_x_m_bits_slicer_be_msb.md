@@ -43,15 +43,22 @@ _Output are updated only when `oe` or `rst` are asserted._
 
 _When `rst` is asserted, the expected value is tested without clock pulse_
 
+## Constant values
+
+* `slice_count := 5`
+* `slice_width := 2`
+* `x := "1001100110"`
+
+
 | rst | oe | cs | ds | q | q_bar | q_watch |
 |---|---|---|---|---|---|---|
-| hi_asserted | hi_negated | hi_negated | hi_negated | '0' | '1' | '0' |
-| hi_negated | hi_asserted | hi_negated | hi_asserted | '0' | '1' | '0' |
-| hi_negated | hi_asserted | hi_asserted | hi_asserted | '1' | '0' | '0' |
-| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '0' |
-| hi_negated | hi_asserted | hi_asserted | hi_negated | '1' | '0' | '0' |
-| hi_negated | hi_negated | hi_asserted | hi_negated | '1' | '0' | '0' |
-| hi_negated | hi_asserted | hi_negated | hi_negated | '0' | '1' | '0' |
-| hi_negated | hi_asserted | hi_asserted | hi_negated | '1' | '0' | '1' |
-| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '0' |
-| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '0' |
+| hi_asserted | hi_negated | hi_negated | hi_negated | "00" | "11" | '0' |
+| hi_negated | hi_asserted | hi_negated | hi_asserted | "00" | "11" | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_asserted | "10" | "01" | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | "01" | "10" | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | "10" | "01" | '0' |
+| hi_negated | hi_negated | hi_asserted | hi_negated | "10" | "01" | '0' |
+| hi_negated | hi_asserted | hi_negated | hi_negated | "01" | "10" | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | "10" | "01" | '1' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | "00" | "11" | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | "00" | "11" | '0' |
