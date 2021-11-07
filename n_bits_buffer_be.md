@@ -25,8 +25,12 @@ A data buffer.
 |---|---|---|---|
 |x|in|vc(width - 1 downto 0)|data to buffer|
 
-## Input signals
+## Output signals
 
 |Name|Direction|Type|Description|
 |---|---|---|---|
 |q|out|vc(width - 1 downto 0)|the buffered data|
+
+## Test bench
+
+_When `rst` is asserted, the expected value is tested without clock pulse_
