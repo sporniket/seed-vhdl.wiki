@@ -28,7 +28,7 @@ _Input are used only when `cs` is asserted._
 |ds|in|hi|data strobe : when asserted at leading clock edge, the register loads its value from `x` ; when `oe` is asserted, the MSB is available at `q`|
 |x|in|vc(width - 1 downto 0)|data to serialize|
 
-## Input signals
+## Output signals
 
 _Output are updated only when `oe` or `rst` are asserted._
 
@@ -37,3 +37,7 @@ _Output are updated only when `oe` or `rst` are asserted._
 |q|out|hi|the next bit, starting from the MSB|
 |q_bar|out|lo|the negated value of `q`|
 |q_ack|out|hi|'ACKnowledge', asserted when `q` is the LSB (Least Significant Bit)|
+
+## Test bench
+
+_When `rst` is asserted, the expected value is tested without clock pulse_
