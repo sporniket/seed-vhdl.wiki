@@ -2,14 +2,14 @@
 
 # Synopsis
 
-Deserialize a sequence of _N_ values of _M_ bits into a _N×M_ bits value, starting from the Most Significant Slice (MSS). When _M = 1_, this is a deserializer.
+A set of k registers, each register can store a n-bits value.
 
 ## Parameters
 
 |Name|Type|Default|Description|
 |---|---|---|---|
-|slice_count|integer|32|The number of slices|
-|slice_width|integer|1|The width of each slice|
+|register_count|positive|8|The number of registers, better with powers of 2 (1,2,4,8,...)|
+|register_width|integer|32|The width of each register|
 
 # Ports
 
@@ -28,7 +28,10 @@ _Input are used only when `cs` is asserted._
 
 |Name|Direction|Type|Description|
 |---|---|---|---|
-|x|in|vc(slice_width - 1 downto 0)|a slice of the full data|
+|x_select|in|natural range 0 to register_count - 1|select the register to use|
+|x_strobe|in|hi|data strobe, asserted to load `x_value` into the selected register|
+|x_value|in|vc(register_width - 1 downto 0)|the value to load into the selected register|
+
 
 ## Output signals
 
@@ -36,13 +39,13 @@ _Output are updated only when `oe` or `rst` are asserted._
 
 |Name|Direction|Type|Description|
 |---|---|---|---|
-|q|out|vc(slice_count * slice_width - 1 downto 0)|the value being deserialized|
-|q_bar|out|vc(slice_count * slice_width - 1 downto 0)|the negated value of `q`|
-|q_strobe|out|hi|output strobe, asserted when the LSS (Least Significant Slice) has been joined, meaning that `q` holds the final result|
+|q|out|vc(register_width - 1 downto 0)|the value of the selected register|
 
 ## Test bench
 
 _When `rst` is asserted, the expected value is tested without clock pulse_
+
+> TO BE DONE
 
 ## Constant values
 
