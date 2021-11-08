@@ -43,8 +43,6 @@ _Output are updated only when `oe` or `rst` are asserted._
 
 _When `rst` is asserted, the expected value is tested without clock pulse_
 
-> TO BE DONE
-
 ## Constant values
 
 * `register_count := 2`
