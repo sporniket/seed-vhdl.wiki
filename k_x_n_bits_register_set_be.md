@@ -2,7 +2,7 @@
 
 # Synopsis
 
-A set of k registers, each register can store a n-bits value.
+A set of _K_ registers, each register can store a _N_-bits value. When _K = 1_, this is a buffer.
 
 ## Parameters
 
@@ -49,19 +49,17 @@ _When `rst` is asserted, the expected value is tested without clock pulse_
 
 ## Constant values
 
-* `slice_count := 5`
-* `slice_width := 2`
+* `register_count := 2`
+* `register_width := 2`
 
 ## Test descriptors
 
-| rst | oe | cs | x | q | q_bar | q_strobe |
+| rst | oe | cs | x_sel | x_strobe | x_val | q |
 |---|---|---|---|---|---|---|
-| hi_asserted | hi_negated | hi_negated | "11" | "0000000000" | "1111111111" | '0' |
-| hi_negated | hi_asserted | hi_negated | "11" | "0000000000" | "1111111111" | '0' |
-| hi_negated | hi_asserted | hi_asserted | "10" | "0000000010" | "1111111101" | '0' |
-| hi_negated | hi_asserted | hi_asserted | "01" | "0000001001" | "1111110110" | '0' |
-| hi_negated | hi_asserted | hi_asserted | "10" | "0000100110" | "1111011001" | '0' |
-| hi_negated | hi_negated | hi_asserted | "10" | "0000100110" | "1111011001" | '0' |
-| hi_negated | hi_asserted | hi_negated | "01" | "0010011010" | "1101100101" | '0' |
-| hi_negated | hi_asserted | hi_asserted | "10" | "1001101010" | "0110010101" | '1' |
-| hi_negated | hi_asserted | hi_asserted | "00" | "0110101000" | "1001010111" | '0' |
+| hi_asserted | hi_negated | hi_negated | 0 | hi_negated | "11" | "00" |
+| hi_negated | hi_asserted | hi_asserted | 0 | hi_negated | "11" | "00" |
+| hi_negated | hi_asserted | hi_asserted | 1 | hi_negated | "11" | "00" |
+| hi_negated | hi_asserted | hi_asserted | 0 | hi_asserted | "01" | "01" |
+| hi_negated | hi_negated | hi_asserted | 1 | hi_asserted | "10" | "01" |
+| hi_negated | hi_asserted | hi_asserted | 1 | hi_negated | "11" | "10" |
+| hi_negated | hi_asserted | hi_asserted | 0 | hi_negated | "11" | "01" |
