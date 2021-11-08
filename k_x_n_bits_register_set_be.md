@@ -1,5 +1,3 @@
-> Work in progress !!
-
 # Synopsis
 
 A set of _K_ registers, each register can store a _N_-bits value. When _K = 1_, this is a buffer.
