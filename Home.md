@@ -16,5 +16,5 @@ Welcome to the seed-vhdl wiki!
 
 * [[serdes]]:[[n_bits_deserializer_be_msb]]
 * [[serdes]]:[[n_bits_serializer_be_msb]]
-* muxer
-* demuxer
+* [[k_channels_x_n_bits_muxer_be]]
+* [[k_channels_x_n_bits_demuxer_be]]
