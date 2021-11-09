@@ -57,5 +57,7 @@ _When `rst` is asserted, the expected value is tested without clock pulse_
 | hi_negated | hi_asserted | hi_asserted | 1 | hi_negated | "11" | "00" |
 | hi_negated | hi_asserted | hi_asserted | 0 | hi_asserted | "01" | "01" |
 | hi_negated | hi_negated | hi_asserted | 1 | hi_asserted | "10" | "01" |
-| hi_negated | hi_asserted | hi_asserted | 1 | hi_negated | "11" | "10" |
+| hi_negated | hi_asserted | hi_negated | 1 | hi_negated | "11" | "10" |
 | hi_negated | hi_asserted | hi_asserted | 0 | hi_negated | "11" | "01" |
+| hi_negated | hi_asserted | hi_negated | 1 | hi_negated | "11" | "01" |
+| hi_negated | hi_asserted | hi_asserted | 1 | hi_negated | "11" | "10" |
