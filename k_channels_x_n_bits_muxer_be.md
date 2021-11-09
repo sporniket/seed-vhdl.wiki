@@ -1,5 +1,3 @@
-> WIP
-
 # Synopsis
 
 Muxer that outputs a n-bits value selected among k values.
