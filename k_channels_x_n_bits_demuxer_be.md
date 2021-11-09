@@ -27,6 +27,7 @@ _Input are used only when `cs` is asserted._
 |Name|Direction|Type|Description|
 |---|---|---|---|
 |x|in|vc(channel_width - 1 downto 0)|the muxed value|
+|x_latch|in|hi|when asserted, the channels that are not selected keep their value ; when negated, thoses channels are zeroed|
 |x_sel|in|natural range 0 to channel_count - 1|The channel to select|
 
 
