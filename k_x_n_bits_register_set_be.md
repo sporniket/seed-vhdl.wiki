@@ -50,7 +50,7 @@ _When `rst` is asserted, the expected value is tested without clock pulse_
 
 ## Test descriptors
 
-| rst | oe | cs | x_sel | x_strobe | x_val | q |
+| rst | oe | cs | x_select | x_strobe | x_value | q |
 |---|---|---|---|---|---|---|
 | hi_asserted | hi_negated | hi_negated | 0 | hi_negated | "11" | "00" |
 | hi_negated | hi_asserted | hi_asserted | 0 | hi_negated | "11" | "00" |
