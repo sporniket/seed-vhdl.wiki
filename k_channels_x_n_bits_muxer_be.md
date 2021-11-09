@@ -36,7 +36,7 @@ _Output are updated only when `oe` or `rst` are asserted._
 
 |Name|Direction|Type|Description|
 |---|---|---|---|
-|q|out|vc(channel_count * channel_width - 1 downto 0)|the value from the selected channel|
+|q|out|vc(channel_width - 1 downto 0)|the value from the selected channel|
 
 ## Test bench
 
