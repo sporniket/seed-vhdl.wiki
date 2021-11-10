@@ -21,6 +21,8 @@ A data buffer.
 
 ## Input signals
 
+_Input are used only when `cs` is asserted._
+
 |Name|Direction|Type|Description|
 |---|---|---|---|
 |x|in|vc(width - 1 downto 0)|data to buffer|
