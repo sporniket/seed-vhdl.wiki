@@ -33,25 +33,23 @@ _None_
 
 _When `rst` is asserted, the expected value is tested without clock pulse_
 
-> TODO FROM HERE
-
 ## Constant values
 
-* `channel_count := 2`
-* `channel_width := 2`
+* `width := 3`
 
 ## Test descriptors
 
 | rst | oe | cs | q |
 |---|---|---|---|
-| hi_asserted | hi_negated | hi_negated | "10" | hi_asserted | 0 | "0000" |
-| hi_asserted | hi_negated | hi_negated | "10" | hi_asserted | 1 | "0000" |
-| hi_negated | hi_asserted | hi_negated | "10" | hi_asserted | 1 | "0000" |
-| hi_negated | hi_asserted | hi_negated | "01" | hi_asserted | 0 | "0000" |
-| hi_negated | hi_asserted | hi_asserted | "01" | hi_asserted | 0 | "0001" |
-| hi_negated | hi_asserted | hi_asserted | "10" | hi_asserted | 1 | "1001" |
-| hi_negated | hi_asserted | hi_negated | "11" | hi_asserted | 0 | "1001" |
-| hi_negated | hi_negated | hi_asserted | "11" | hi_asserted | 0 | "1001" |
-| hi_negated | hi_negated | hi_asserted | "00" | hi_asserted | 1 | "1001" |
-| hi_negated | hi_asserted | hi_negated | "10" | hi_asserted | 0 | "0011" |
-| hi_negated | hi_asserted | hi_asserted | "10" | hi_negated | 1 | "1000" |
+| hi_asserted | hi_negated | hi_negated | "000" |
+| hi_negated | hi_asserted | hi_asserted | "001" |
+| hi_negated | hi_asserted | hi_asserted | "010" |
+| hi_negated | hi_asserted | hi_asserted | "011" |
+| hi_negated | hi_negated |  hi_asserted | "011" |
+| hi_negated | hi_negated |  hi_asserted | "011" |
+| hi_negated | hi_asserted | hi_negated |  "101" |
+| hi_negated | hi_asserted | hi_negated |  "101" |
+| hi_negated | hi_asserted | hi_asserted | "110" |
+| hi_negated | hi_asserted | hi_asserted | "111" |
+| hi_negated | hi_asserted | hi_asserted | "000" |
+| hi_negated | hi_asserted | hi_asserted | "001" |
