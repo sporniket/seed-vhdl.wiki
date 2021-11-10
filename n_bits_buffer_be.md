@@ -29,6 +29,8 @@ _Input are used only when `cs` is asserted._
 
 ## Output signals
 
+_Output are updated only when `oe` or `rst` are asserted._
+
 |Name|Direction|Type|Description|
 |---|---|---|---|
 |q|out|vc(width - 1 downto 0)|the buffered data|
