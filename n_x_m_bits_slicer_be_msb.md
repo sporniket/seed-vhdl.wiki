@@ -49,6 +49,7 @@ _When `rst` is asserted, the expected value is tested without clock pulse_
 * `slice_width := 2`
 * `x := "1001100110"`
 
+## Test descriptors
 
 | rst | oe | cs | x_strobe | q | q_bar | q_strobe |
 |---|---|---|---|---|---|---|
