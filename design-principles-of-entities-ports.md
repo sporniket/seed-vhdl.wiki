@@ -1,6 +1,8 @@
 Unless stated otherwise, the design of entities will abide to the following principles :
 
-* **Input port are active high logic.** The models are freed from physical consideration that makes active low logic easier or desirable.
+* **Input ports are active high logic.** The models are freed from physical consideration that makes active low logic easier or desirable. 
+* **Output ports are active high logic, most of the time.** Unless one output port is the negated version of another output port (e.g. `q <= int_signal ; q <= not int_signal`).
+* **No bidirectionnal port, no three-state.** Such port are reserved to write the interface between the physical ports from the CPLD/FPGA and the entities inside.
 * **Entities will at least have the following input control signals** : `rst`, `clk`, `cs`, `oe`
   * `rst` : the asynchronous reset signal. When it is asserted, the internal logic **MUST** be set to a known initial state «_zero_», and the output ports **MUST** be updated accordingly.
   * `clk` : the clocking signal. When `rst` is negated, the entity logic is performed at the leading edge of `clk`.
