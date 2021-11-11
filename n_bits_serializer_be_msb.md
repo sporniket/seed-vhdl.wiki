@@ -25,8 +25,8 @@ _Inputs are used only when `cs` is asserted._
 
 |Name|Direction|Type|Description|
 |---|---|---|---|
-|ds|in|hi|data strobe : when asserted at leading clock edge, the register loads its value from `x` ; when `oe` is asserted, the MSB is available at `q`|
 |x|in|vc(width - 1 downto 0)|data to serialize|
+|x_strobe|in|hi|data strobe : when asserted at leading clock edge, the register loads its value from `x`, and outputs the MSB is to `q`|
 
 ## Output signals
 
@@ -36,8 +36,28 @@ _Outputs are updated only when `oe` or `rst` are asserted._
 |---|---|---|---|
 |q|out|hi|the next bit, starting from the MSB|
 |q_bar|out|lo|the negated value of `q`|
-|q_ack|out|hi|'ACKnowledge', asserted when `q` is the LSB (Least Significant Bit)|
+|q_strobe|out|hi|output strobe, asserted when `q` is the LSB (Least Significant Bit)|
 
 ## Test bench
 
 _When `rst` is asserted, the expected value is tested without clock pulse_
+
+## Constant values
+
+* `width := 5`
+* `x := "10101"`
+
+## Test descriptors
+
+| rst | oe | cs | x_strobe | q | q_bar | q_strobe |
+|---|---|---|---|---|---|---|
+| hi_asserted | hi_negated | hi_negated | hi_negated | '0' | '1' | '0' |
+| hi_negated | hi_asserted | hi_negated | hi_asserted | '0' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_asserted | '1' | '0' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '1' | '0' | '0' |
+| hi_negated | hi_negated | hi_asserted | hi_negated | '1' | '0' | '0' |
+| hi_negated | hi_asserted | hi_negated | hi_negated | '0' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '1' | '0' | '1' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '0' |
