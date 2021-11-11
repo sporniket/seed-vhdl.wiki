@@ -22,7 +22,7 @@ Muxer that outputs a n-bits value selected among k values.
 
 ## Input signals
 
-_Input are used only when `cs` is asserted._
+_Inputs are used only when `cs` is asserted._
 
 |Name|Direction|Type|Description|
 |---|---|---|---|
@@ -32,7 +32,7 @@ _Input are used only when `cs` is asserted._
 
 ## Output signals
 
-_Output are updated only when `oe` or `rst` are asserted._
+_Outputs are updated only when `oe` or `rst` are asserted._
 
 |Name|Direction|Type|Description|
 |---|---|---|---|

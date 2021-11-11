@@ -22,7 +22,7 @@ Demuxer that outputs a stream of n-bit value into a k×n-bits value representing
 
 ## Input signals
 
-_Input are used only when `cs` is asserted._
+_Inputs are used only when `cs` is asserted._
 
 |Name|Direction|Type|Description|
 |---|---|---|---|
@@ -33,7 +33,7 @@ _Input are used only when `cs` is asserted._
 
 ## Output signals
 
-_Output are updated only when `oe` or `rst` are asserted._
+_Outputs are updated only when `oe` or `rst` are asserted._
 
 |Name|Direction|Type|Description|
 |---|---|---|---|

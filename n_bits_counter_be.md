@@ -25,7 +25,7 @@ _None_
 
 ## Output signals
 
-_Output are updated only when `oe` or `rst` are asserted._
+_Outputs are updated only when `oe` or `rst` are asserted._
 
 |Name|Direction|Type|Description|
 |---|---|---|---|
