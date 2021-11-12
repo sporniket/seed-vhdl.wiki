@@ -51,7 +51,7 @@ _When `rst` is asserted, the expected value is tested without clock pulse_
 ## Test descriptors
 
 | rst | oe | cs | x | x_latch | x_sel | q |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | hi_asserted | hi_negated | hi_negated | "10" | hi_asserted | 0 | "0000" |
 | hi_asserted | hi_negated | hi_negated | "10" | hi_asserted | 1 | "0000" |
 | hi_negated | hi_asserted | hi_negated | "10" | hi_asserted | 1 | "0000" |
