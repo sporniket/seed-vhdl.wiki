@@ -8,6 +8,8 @@ _Entities that are indented below another entity are specializations of that ent
 
 ## DONE
 
+* [[k_channels_x_n_bits_demuxer_be]]
+* [[k_channels_x_n_bits_muxer_be]]
 * [[k_x_n_bits_register_set_be]]
   * [[n_bits_buffer_be]]
 * [[n_bits_counter_be]]
@@ -18,5 +20,3 @@ _Entities that are indented below another entity are specializations of that ent
 
 ## TODO
 
-* [[k_channels_x_n_bits_muxer_be]]
-* [[k_channels_x_n_bits_demuxer_be]]
