@@ -35,7 +35,7 @@ _Outputs are updated only when `oe` or `rst` are asserted._
 |---|---|---|---|
 |q|out|vc(width - 1 downto 0)|the value being deserialized|
 |q_bar|out|vc(width - 1 downto 0)|the negated value of `q`|
-|q_strobe|out|hi|output strobe, asserted when the LSB (Least Significant Bit) has been joined, meaning that `q` holds the final result|
+|q_strobe|out|hi|output strobe, asserted every `width` when the LSB (Least Significant Bit) has been joined, meaning that `q` holds the final result|
 
 ## Test bench
 
@@ -58,3 +58,7 @@ _When `rst` is asserted, the expected value is tested without clock pulse_
 | hi_negated | hi_asserted | hi_negated | '0' | "01010" | "10101" | '0' |
 | hi_negated | hi_asserted | hi_asserted | '1' | "10101" | "01010" | '1' |
 | hi_negated | hi_asserted | hi_asserted | '0' | "01010" | "10101" | '0' |
+| hi_negated | hi_asserted | hi_asserted | '0' | "10100" | "01011" | '0' |
+| hi_negated | hi_asserted | hi_asserted | '0' | "01000" | "10111" | '0' |
+| hi_negated | hi_asserted | hi_asserted | '0' | "10000" | "01111" | '0' |
+| hi_negated | hi_asserted | hi_asserted | '0' | "00000" | "11111" | '1' |
