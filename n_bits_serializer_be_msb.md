@@ -36,6 +36,7 @@ _Outputs are updated only when `oe` or `rst` are asserted._
 |---|---|---|---|
 |q|out|hi|the next bit, starting from the MSB|
 |q_bar|out|lo|the negated value of `q`|
+|q_clk|out|hi|Pulse signaling an update from the output|
 |q_strobe|out|hi|output strobe, asserted when `q` is the LSB (Least Significant Bit)|
 
 ## Test bench
