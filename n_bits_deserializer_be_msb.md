@@ -35,6 +35,7 @@ _Outputs are updated only when `oe` or `rst` are asserted._
 |---|---|---|---|
 |q|out|vc(width - 1 downto 0)|the value being deserialized|
 |q_bar|out|vc(width - 1 downto 0)|the negated value of `q`|
+|q_clk|out|hi|Pulse signaling an update from the output|
 |q_strobe|out|hi|output strobe, asserted every `width` when the LSB (Least Significant Bit) has been joined, meaning that `q` holds the final result|
 
 ## Test bench
