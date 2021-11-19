@@ -38,6 +38,7 @@ _Outputs are updated only when `oe` or `rst` are asserted._
 |Name|Direction|Type|Description|
 |---|---|---|---|
 |q|out|vc(register_width - 1 downto 0)|the value of the selected register|
+|q_clk|out|hi|Pulse signaling an update from the output|
 
 ## Test bench
 
