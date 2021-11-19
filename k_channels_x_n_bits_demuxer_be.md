@@ -38,6 +38,7 @@ _Outputs are updated only when `oe` or `rst` are asserted._
 |Name|Direction|Type|Description|
 |---|---|---|---|
 |q|out|vc(channel_count * channel_width - 1 downto 0)|The concatenation of the k channels `x(k-1) & ... & x(0)`|
+|q_clk|out|hi|Pulse signaling an update from the output|
 
 ## Test bench
 
