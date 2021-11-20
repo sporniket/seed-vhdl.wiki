@@ -50,15 +50,15 @@ _When `rst` is asserted, the expected value is tested without clock pulse_
 
 ## Test descriptors
 
-| rst | oe | cs | x_strobe | q | q_bar | q_strobe |
-|---|---|---|---|---|---|---|
-| hi_asserted | hi_negated | hi_negated | hi_negated | '0' | '1' | '0' |
-| hi_negated | hi_asserted | hi_negated | hi_asserted | '0' | '1' | '0' |
-| hi_negated | hi_asserted | hi_asserted | hi_asserted | '1' | '0' | '0' |
-| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '0' |
-| hi_negated | hi_asserted | hi_asserted | hi_negated | '1' | '0' | '0' |
-| hi_negated | hi_negated | hi_asserted | hi_negated | '1' | '0' | '0' |
-| hi_negated | hi_asserted | hi_negated | hi_negated | '0' | '1' | '0' |
-| hi_negated | hi_asserted | hi_asserted | hi_negated | '1' | '0' | '1' |
-| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '0' |
-| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '0' |
+| rst | oe | cs | x_strobe | q | q_bar | q_clk | q_strobe |
+|---|---|---|---|---|---|---|---|
+| hi_asserted | hi_negated | hi_negated | hi_negated | '0' | '1' | '0' | '0' |
+| hi_negated | hi_asserted | hi_negated | hi_asserted | '0' | '1' | '0' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_asserted | '1' | '0' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '1' | '0' | '1' | '0' |
+| hi_negated | hi_negated | hi_asserted | hi_negated | '1' | '0' | '0' | '0' |
+| hi_negated | hi_asserted | hi_negated | hi_negated | '0' | '1' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '1' | '0' | '1' | '1' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | hi_negated | '0' | '1' | '1' | '0' |

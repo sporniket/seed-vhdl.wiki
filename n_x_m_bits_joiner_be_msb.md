@@ -50,18 +50,18 @@ _When `rst` is asserted, the expected value is tested without clock pulse_
 
 ## Test descriptors
 
-| rst | oe | cs | x | q | q_bar | q_strobe |
-|---|---|---|---|---|---|---|
-| hi_asserted | hi_negated | hi_negated | "11" | "0000000000" | "1111111111" | '0' |
-| hi_negated | hi_asserted | hi_negated | "11" | "0000000000" | "1111111111" | '0' |
-| hi_negated | hi_asserted | hi_asserted | "10" | "0000000010" | "1111111101" | '0' |
-| hi_negated | hi_asserted | hi_asserted | "01" | "0000001001" | "1111110110" | '0' |
-| hi_negated | hi_asserted | hi_asserted | "10" | "0000100110" | "1111011001" | '0' |
-| hi_negated | hi_negated | hi_asserted | "10" | "0000100110" | "1111011001" | '0' |
-| hi_negated | hi_asserted | hi_negated | "01" | "0010011010" | "1101100101" | '0' |
-| hi_negated | hi_asserted | hi_asserted | "10" | "1001101010" | "0110010101" | '1' |
-| hi_negated | hi_asserted | hi_asserted | "00" | "0110101000" | "1001010111" | '0' |
-| hi_negated | hi_asserted | hi_asserted | "00" | "1010100000" | "0101011111" | '0' |
-| hi_negated | hi_asserted | hi_asserted | "00" | "1010000000" | "0101111111" | '0' |
-| hi_negated | hi_asserted | hi_asserted | "00" | "1000000000" | "0111111111" | '0' |
-| hi_negated | hi_asserted | hi_asserted | "00" | "0000000000" | "1111111111" | '1' |
+| rst | oe | cs | x | q | q_bar | q_clk | q_strobe |
+|---|---|---|---|---|---|---|---|
+| hi_asserted | hi_negated | hi_negated | "11" | "0000000000" | "1111111111" | '0' | '0' |
+| hi_negated | hi_asserted | hi_negated | "11" | "0000000000" | "1111111111" | '0' | '0' |
+| hi_negated | hi_asserted | hi_asserted | "10" | "0000000010" | "1111111101" | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | "01" | "0000001001" | "1111110110" | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | "10" | "0000100110" | "1111011001" | '1' | '0' |
+| hi_negated | hi_negated | hi_asserted | "10" | "0000100110" | "1111011001" | '0' | '0' |
+| hi_negated | hi_asserted | hi_negated | "01" | "0010011010" | "1101100101" | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | "10" | "1001101010" | "0110010101" | '1' | '1' |
+| hi_negated | hi_asserted | hi_asserted | "00" | "0110101000" | "1001010111" | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | "00" | "1010100000" | "0101011111" | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | "00" | "1010000000" | "0101111111" | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | "00" | "1000000000" | "0111111111" | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | "00" | "0000000000" | "1111111111" | '1' | '1' |

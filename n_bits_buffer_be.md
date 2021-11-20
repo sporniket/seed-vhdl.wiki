@@ -46,11 +46,11 @@ _When `rst` is asserted, the expected value is tested without clock pulse_
 
 ## Test descriptors
 
-| rst | oe | cs | d | q |
-|---|---|---|---|---|
-| hi_asserted | hi_negated | hi_negated | "11111" | "00000" |
-| hi_negated | hi_asserted | hi_asserted | "11111" | "11111" |
-| hi_negated | hi_asserted | hi_asserted | "10101" | "10101" |
-| hi_negated | hi_negated |  hi_asserted | "01010" | "10101" |
-| hi_negated | hi_asserted | hi_negated |  "11011" | "01010" |
-| hi_negated | hi_asserted | hi_asserted | "00011" | "00011" |
+| rst | oe | cs | d | q | q_clk |
+|---|---|---|---|---|---|
+| hi_asserted | hi_negated | hi_negated | "11111" | "00000" | '0' |
+| hi_negated | hi_asserted | hi_asserted | "11111" | "11111" | '1' |
+| hi_negated | hi_asserted | hi_asserted | "10101" | "10101" | '1' |
+| hi_negated | hi_negated |  hi_asserted | "01010" | "10101" | '0' |
+| hi_negated | hi_asserted | hi_negated |  "11011" | "01010" | '1' |
+| hi_negated | hi_asserted | hi_asserted | "00011" | "00011" | '1' |
