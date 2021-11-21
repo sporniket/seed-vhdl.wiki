@@ -2,6 +2,10 @@
 
 A.k.a shift register, transform a given value into it's sequence of bits, starting from the Most Significant Bit (MSB).
 
+## Requires
+
+* [[n_x_m_bits_slicer_be_msb]]
+
 ## Parameters
 
 |Name|Type|Default|Description|
