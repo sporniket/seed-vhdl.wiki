@@ -2,6 +2,10 @@
 
 A.k.a shift register, transform a sequence of bits, starting from the Most Significant Bit (MSB), into an n-bit value.
 
+## Requires
+
+* [[n_x_m_bits_joiner_be_msb]]
+
 ## Parameters
 
 |Name|Type|Default|Description|
