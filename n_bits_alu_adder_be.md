@@ -42,8 +42,8 @@ _Outputs are updated only when `oe` or `rst` are asserted._
 |q|out|vc(width - 1 downto 0)|the result|
 |q_carry|out|hi|Asserted when there is a carry|
 |q_clk|out|hi|Pulse signaling an update from the output|
-|q_overflow|out|hi|Asserted when the result cannot be represented on a n-bits value|
 |q_negative|out|hi|Asserted when the MSB of the result is asserted|
+|q_overflow|out|hi|Asserted when the result cannot be represented on a n-bits value|
 |q_zero|out|hi|Asserted when the result is zero|
 
 ## Test bench
@@ -56,8 +56,8 @@ _When `rst` is asserted, the expected value is tested without clock pulse_
 
 ## Test descriptors
 
-| rst | oe | cs | x_carry | x1 | x2 | q | q_clk |
-|---|---|---|---|---|---|
+| rst | oe | cs | x_carry | x1 | x2 | q | q_carry | q_clk | q_negative | q_overflow | q_zero |
+|---|---|---|---|---|---|---|---|---|---|---|---|
 | hi_asserted | hi_negated | hi_negated | "11111" | "00000" | '0' |
 | hi_negated | hi_asserted | hi_asserted | "11111" | "11111" | '1' |
 | hi_negated | hi_asserted | hi_asserted | "10101" | "10101" | '1' |
