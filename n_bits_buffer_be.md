@@ -2,6 +2,10 @@
 
 A data buffer.
 
+## Requires
+
+* [[k_x_n_bits_register_set_be]]
+
 ## Parameters
 
 |Name|Type|Default|Description|
