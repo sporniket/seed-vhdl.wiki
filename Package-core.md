@@ -12,6 +12,8 @@ For each semantic, their is :
 * A `leading_edge`, when a signal transitions to the _asserted_ value ;
 * A `trailing_edge`, when a signal transitions to the _negated_ value.
 
+_The semantic is purely a convention to help the developper writing self documented code. It is not enforced._
+
 ## Short name of `std_logic_vector`
 
 `std_logic_vector` is subtyped with `vc`.
