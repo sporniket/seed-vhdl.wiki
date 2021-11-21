@@ -20,5 +20,17 @@ Entities are grouped by _level of dependencies_ : an entity of level _N_ require
 * [[n_bits_deserializer_be_msb]]
 * [[n_bits_serializer_be_msb]]
 
-## TODO
+# List of packages
 
+A package is a collection of helpers related togethers : types, constants, functions, procedures.
+
+* [[Package core]]
+* [[Package test]]
+
+# TODO
+
+## Entities
+
+## Packages
+
+* [[Package alu]] : helpers to implement arithmetic logic units (ALU).
