@@ -52,14 +52,19 @@ _When `rst` is asserted, the expected value is tested without clock pulse_
 
 ## Constant values
 
-* `width := 4`
+* `width := 2`
 
 ## Test descriptors
 
 | rst | oe | cs | x_carry | x1 | x2 | q | q_carry | q_clk | q_negative | q_overflow | q_zero |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| hi_asserted | hi_negated | hi_negated | "11111" | "00000" | '0' |
-| hi_negated | hi_asserted | hi_asserted | "11111" | "11111" | '1' |
+| hi_asserted | hi_negated | hi_negated | '1' | "10" | "01" | "00" | '0' | '0' | '0' | '0' | '1' |
+| hi_negated | hi_negated | hi_asserted | '0' | "00" | "00" | "00" | '0' | '0' | '0' | '0' | '1' |
+| hi_negated | hi_asserted | hi_negated | '0' | "00" | "01" | "00" | '0' | '1' | '0' | '0' | '1' |
+| hi_negated | hi_asserted | hi_asserted | '0' | "00" | "01" | "01" | '0' | '1' | '0' | '0' | '0' |
+| hi_negated | hi_asserted | hi_asserted | '0' | "00" | "10" | "10" | '0' | '1' | '1' | '0' | '0' |
+| hi_negated | hi_asserted | hi_asserted | '0' | "00" | "11" | "11" | '0' | '1' | '1' | '0' | '0' |
+| hi_negated | hi_negated | hi_asserted | '0' | "00" | '1' |
 | hi_negated | hi_asserted | hi_asserted | "10101" | "10101" | '1' |
 | hi_negated | hi_negated |  hi_asserted | "01010" | "10101" | '0' |
 | hi_negated | hi_asserted | hi_negated |  "11011" | "01010" | '1' |
