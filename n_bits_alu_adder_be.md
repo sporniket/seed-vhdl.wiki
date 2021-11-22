@@ -64,8 +64,9 @@ _When `rst` is asserted, the expected value is tested without clock pulse_
 | hi_negated | hi_asserted | hi_asserted | '0' | "00" | "01" | "01" | '0' | '1' | '0' | '0' | '0' |
 | hi_negated | hi_asserted | hi_asserted | '0' | "00" | "10" | "10" | '0' | '1' | '1' | '0' | '0' |
 | hi_negated | hi_asserted | hi_asserted | '0' | "00" | "11" | "11" | '0' | '1' | '1' | '0' | '0' |
-| hi_negated | hi_negated | hi_asserted | '0' | "00" | '1' |
-| hi_negated | hi_asserted | hi_asserted | "10101" | "10101" | '1' |
-| hi_negated | hi_negated |  hi_asserted | "01010" | "10101" | '0' |
-| hi_negated | hi_asserted | hi_negated |  "11011" | "01010" | '1' |
-| hi_negated | hi_asserted | hi_asserted | "00011" | "00011" | '1' |
+| hi_negated | hi_asserted | hi_asserted | '0' | "01" | "01" | "10" | '0' | '1' | '1' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | '0' | "01" | "10" | "11" | '0' | '1' | '1' | '0' | '0' |
+| hi_negated | hi_asserted | hi_asserted | '0' | "01" | "11" | "00" | '1' | '1' | '0' | '0' | '1' |
+| hi_negated | hi_asserted | hi_asserted | '0' | "10" | "10" | "00" | '1' | '1' | '1' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | '0' | "10" | "11" | "01" | '1' | '1' | '0' | '1' | '0' |
+| hi_negated | hi_asserted | hi_asserted | '0' | "11" | "11" | "10" | '1' | '1' | '1' | '0' | '0' |
