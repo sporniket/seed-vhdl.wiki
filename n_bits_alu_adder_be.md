@@ -1,5 +1,3 @@
-> DRAFT
-
 # Synopsis
 
 Addition operation for an Arithmetic Logic Unit.
