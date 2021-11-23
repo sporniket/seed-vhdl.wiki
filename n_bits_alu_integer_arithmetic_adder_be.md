@@ -6,13 +6,13 @@ _Q &larr; X1 + X2 + CARRY_
 
 ## Condition codes
 
-_Zero &larr; (Q = "00...0") ? '1' : '0'_
+_Carry &larr; Q(N) `-- Before troncation to n bits`_
 
 _Negative &larr; Q(N-1)_
 
-_Carry &larr; Q(N) `-- Before troncation to n bits`_
-
 _Overflow &larr; (X1(N - 1) AND X2(N - 1)) EOR Q(N - 1)_
+
+_Zero &larr; (Q = "00...0") ? '1' : '0'_
 
 ## Parameters
 
