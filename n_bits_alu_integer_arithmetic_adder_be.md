@@ -4,6 +4,16 @@ Addition for an Arithmetic Logic Unit on integer n-bits values.
 
 _Q &larr; X1 + X2 + CARRY_
 
+## Condition codes
+
+_Zero &larr; (Q = "00...0") ? '1' : '0'_
+
+_Negative &larr; Q(N-1)_
+
+_Carry &larr; Q(N) `-- Before troncation to n bits`
+
+_Overflow &larr; (X1(N - 1) AND X2(N - 1) AND NOT(Q(N - 1))) OR ()
+
 ## Parameters
 
 |Name|Type|Default|Description|
