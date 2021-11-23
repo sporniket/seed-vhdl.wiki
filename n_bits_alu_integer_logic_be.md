@@ -1,4 +1,7 @@
 > TODO
+# Synopsis
+
+Boolean operations for an Arithmetic Logic Unit on integer n-bits values.
 
 | Not | Opcode | Operation | Description |
 |---|---|---|---|
