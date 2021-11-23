@@ -10,9 +10,9 @@ _Zero &larr; (Q = "00...0") ? '1' : '0'_
 
 _Negative &larr; Q(N-1)_
 
-_Carry &larr; Q(N) `-- Before troncation to n bits`
+_Carry &larr; Q(N) `-- Before troncation to n bits`_
 
-_Overflow &larr; (X1(N - 1) AND X2(N - 1) AND NOT(Q(N - 1))) OR ()
+_Overflow &larr; (X1(N - 1) AND X2(N - 1)) EOR Q(N - 1)_
 
 ## Parameters
 
