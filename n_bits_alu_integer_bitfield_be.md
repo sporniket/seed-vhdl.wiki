@@ -14,10 +14,10 @@ let `empty` denote the n-bits constant full of '0', and `full` the n-bits consta
 
 |Opcode|Operation|Description|
 |---|---|---|
-|"00"| _Q &larr; X1_ | Test bits on the bitfield {X2,X3}|
-|"01"| _Q &larr; X1[n-1..n-X2+1] & `empty`[n-X2..n-X2-X3+1] & X1[n-X2-X3..0]_ | Clear bits on the bitfield {X2,X3}|
-|"10"| _Q &larr; X1[n-1..n-X2+1] & not(X1[n-X2..n-X2-X3+1]) & X1[n-X2-X3..0]_ | Change bits on the bitfield {X2,X3}|
-|"11"| _Q &larr; X1[n-1..n-X2+1] & 'full'[n-X2..n-X2-X3+1] & X1[n-X2-X3..0]_ | Set bits on the bitfield {X2,X3}|
+|"000"| _Q &larr; X1_ | Test bits on the bitfield {X2,X3}|
+|"001"| _Q &larr; X1[n-1..n-X2+1] & `empty`[n-X2..n-X2-X3+1] & X1[n-X2-X3..0]_ | Clear bits on the bitfield {X2,X3}|
+|"010"| _Q &larr; X1[n-1..n-X2+1] & not(X1[n-X2..n-X2-X3+1]) & X1[n-X2-X3..0]_ | Change bits on the bitfield {X2,X3}|
+|"011"| _Q &larr; X1[n-1..n-X2+1] & 'full'[n-X2..n-X2-X3+1] & X1[n-X2-X3..0]_ | Set bits on the bitfield {X2,X3}|
 
 ## Condition codes
 
