@@ -1,6 +1,6 @@
 # Synopsis
 
-Addition operation for an Arithmetic Logic Unit.
+Integer addition for an Arithmetic Logic Unit.
 
 _Q &larr; X1 + X2 + CARRY_
 
