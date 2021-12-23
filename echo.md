@@ -1,15 +1,12 @@
 # Synopsis
 
-Reproduce the input signal with a bit of delay. The behaviour is asynchronous (combinatorial), with an asynchronous reset.
+Reproduce the input signal with a bit of delay. The initial output is '0'.
 
 # Ports
 
 ## Control signals
 
-|Name|Direction|Type|Description|
-|---|---|---|---|
-|rst|in|hi|asynchronous reset : value is reset to «zero»|
-
+_no control signal_
 
 ## Input signals
 
@@ -27,13 +24,13 @@ Reproduce the input signal with a bit of delay. The behaviour is asynchronous (c
 
 ## Test bench
 
-_No clock pulse, the setup time and hold time is implied to be 2 ns_
+_No clock pulse, the delay between the input and output is 1 ns_
 
 ## Test descriptors
 
-| rst | x | q |
+| x | q_before | q_after |
 |---|---|---|
-| hi_asserted | '1' | '0' |
-| hi_asserted | '0' | '0' |
-| hi_negated | '1' | '1' |
-| hi_negated | '0' | '0' |
+| '1' | '0' | '1' |
+| '1' | '1' | '1' |
+| '0' | '1' | '0' |
+| '0' | '0' | '0' |
