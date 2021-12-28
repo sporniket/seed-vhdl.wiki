@@ -8,6 +8,10 @@ Entities are grouped by _level of dependencies_ : an entity of level _N_ require
 
 ## Level 0 entities
 
+* [[single_bit_echo]]
+
+## Level 1 entities
+
 * [[k_channels_x_n_bits_demuxer_be]]
 * [[k_channels_x_n_bits_muxer_be]]
 * [[k_x_n_bits_register_set_be]]
@@ -15,7 +19,7 @@ Entities are grouped by _level of dependencies_ : an entity of level _N_ require
 * [[n_x_m_bits_joiner_be_msb]]
 * [[n_x_m_bits_slicer_be_msb]]
 
-## Level 1 entities
+## Level 2 entities
 * [[n_bits_buffer_be]]
 * [[n_bits_deserializer_be_msb]]
 * [[n_bits_serializer_be_msb]]
@@ -29,7 +33,6 @@ A package is a collection of helpers related togethers : types, constants, funct
 
 # TODO
 
-* [[single_bit_echo]]
 * [[n_bits_alu_integer_arithmetic_adder_be]]
 * [[n_bits_alu_integer_logic_be]]
 * [[n_bits_alu_integer_bit_be]]
