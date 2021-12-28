@@ -1,6 +1,6 @@
 # Synopsis
 
-Reproduce the input signal with a bit of delay. The initial output is '0'.
+Reproduces the input signal with a bit of delay. The initial output is '0'.
 
 # Ports
 
