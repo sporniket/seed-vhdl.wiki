@@ -37,6 +37,7 @@ A package is a collection of helpers related togethers : types, constants, funct
 * [[n_bits_alu_integer_logic_be]]
 * [[n_bits_alu_integer_bit_be]]
 * [[n_bits_alu_integer_bitfield_be]]
+* [[k_x_n_bits_burst_fifo_be]]
 
 ## Entities
 
